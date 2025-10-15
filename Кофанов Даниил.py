@@ -4,5 +4,6 @@ def main():
  print('15.10.2025')
  print('Вторая подгруппа')
  print('третий файл')
+print('третий файл')
 if __name__ == '__main__':
  main()
